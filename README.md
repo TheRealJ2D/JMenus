@@ -2,8 +2,6 @@
 
 <div align="center">
 
-# JMenus
-
 **A fast, modern GUI menu plugin for Paper and Folia**
 
 Build menus in YAML, in game, or in your browser. Add shops, limits, player input, animations,
