@@ -1,3 +1,5 @@
+![JMenus banner](JMenusBanner.webp)
+
 <div align="center">
 
 # JMenus
